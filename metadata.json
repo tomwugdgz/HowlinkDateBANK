@@ -1,0 +1,7 @@
+{
+  "name": "皓邻精准试用数据公社 (HaoLin Precise Trial)",
+  "description": "A high-end community data asset management platform that connects brands with real residents through sample trials, offline pick-up verification, and mandatory feedback loops.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
